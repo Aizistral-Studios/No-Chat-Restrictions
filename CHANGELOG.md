@@ -1,3 +1,7 @@
+#### **\[Build MC26.4-v1.5.0\]:**
+
+- Initial release for Minecraft 26.4.
+
 #### **\[Build MC26.3-v1.4.0\]:**
 
 - Added `enableMod` option to the config file, allowing users to disable the mod without removing it.
